@@ -1,4 +1,4 @@
-import type { JalaliDate } from '../core/types';
+import type { JalaliDate } from '../core/types.js';
 
 /**
  * A thing that happened (or will happen) on a given day. Each event a day holds

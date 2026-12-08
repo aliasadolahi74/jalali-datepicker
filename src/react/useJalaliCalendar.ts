@@ -17,20 +17,20 @@ import {
   daysInMonth,
   isSameDay,
   todayJalali,
-} from '../core/calendar';
-import { JALALI_MONTHS, PERSIAN_WEEKDAYS_SHORT } from '../core/constants';
+} from '../core/calendar.js';
+import { JALALI_MONTHS, PERSIAN_WEEKDAYS_SHORT } from '../core/constants.js';
 import type {
   BaseDayCell,
   CalendarView,
   JalaliDate,
   JalaliRange,
-} from '../core/types';
-import { toPersianDigits } from '../format/digits';
-import { resolveDayMeta } from '../holidays/resolve';
-import type { HolidayConfig } from '../holidays/types';
-import { IRAN_HOLIDAYS } from '../holidays/iran.holidays';
-import { groupEventsByDay } from '../events/group';
-import type { DayEvent } from '../events/types';
+} from '../core/types.js';
+import { toPersianDigits } from '../format/digits.js';
+import { resolveDayMeta } from '../holidays/resolve.js';
+import type { HolidayConfig } from '../holidays/types.js';
+import { IRAN_HOLIDAYS } from '../holidays/iran.holidays.js';
+import { groupEventsByDay } from '../events/group.js';
+import type { DayEvent } from '../events/types.js';
 
 const NO_EVENTS: DayEvent[] = [];
 

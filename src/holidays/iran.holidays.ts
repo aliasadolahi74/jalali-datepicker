@@ -1,4 +1,4 @@
-import type { HolidayConfig } from './types';
+import type { HolidayConfig } from './types.js';
 
 /**
  * Default Iranian "days off" configuration — the example you can copy, edit, or

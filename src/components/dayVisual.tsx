@@ -9,11 +9,11 @@
  * what stops the two grids from drifting apart visually, which is the whole
  * reason consumers used to fork the grid rather than reuse it.
  */
-import { JALALI_MONTHS, PERSIAN_WEEKDAYS_LONG } from '../core/constants';
-import type { BaseDayCell } from '../core/types';
-import type { DayEvent } from '../events/types';
-import { toPersianDigits } from '../format/digits';
-import { cn } from '../utils/cn';
+import { JALALI_MONTHS, PERSIAN_WEEKDAYS_LONG } from '../core/constants.js';
+import type { BaseDayCell } from '../core/types.js';
+import type { DayEvent } from '../events/types.js';
+import { toPersianDigits } from '../format/digits.js';
+import { cn } from '../utils/cn.js';
 import styles from './JalaliDatePicker.module.css';
 
 /** The visual flags a day cell can carry, independent of how it is rendered. */

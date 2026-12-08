@@ -10,9 +10,9 @@ import {
   eachDayOfInterval,
   isLeapYear,
   todayJalali,
-} from './calendar';
-import type { JalaliDate } from './types';
-import { toGregorian } from '../format/convert';
+} from './calendar.js';
+import type { JalaliDate } from './types.js';
+import { toGregorian } from '../format/convert.js';
 
 const d = (year: number, month: number, day: number): JalaliDate => ({
   year,

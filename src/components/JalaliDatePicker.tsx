@@ -1,17 +1,20 @@
 'use client';
 
-import type { JalaliDate, JalaliRange } from '../core/types';
-import type { CommitMode, EnrichedDayCell } from '../react/useJalaliCalendar';
-import { useJalaliCalendar } from '../react/useJalaliCalendar';
-import type { HolidayConfig } from '../holidays/types';
-import type { DayEvent } from '../events/types';
-import type { DayClickInfo } from './dayClick';
-import { cn } from '../utils/cn';
-import { CalendarFooter } from './CalendarFooter';
-import { CalendarHeader } from './CalendarHeader';
-import { DayGrid } from './DayGrid';
-import { MonthView } from './MonthView';
-import { YearView } from './YearView';
+import type { JalaliDate, JalaliRange } from '../core/types.js';
+import type {
+  CommitMode,
+  EnrichedDayCell,
+} from '../react/useJalaliCalendar.js';
+import { useJalaliCalendar } from '../react/useJalaliCalendar.js';
+import type { HolidayConfig } from '../holidays/types.js';
+import type { DayEvent } from '../events/types.js';
+import type { DayClickInfo } from './dayClick.js';
+import { cn } from '../utils/cn.js';
+import { CalendarFooter } from './CalendarFooter.js';
+import { CalendarHeader } from './CalendarHeader.js';
+import { DayGrid } from './DayGrid.js';
+import { MonthView } from './MonthView.js';
+import { YearView } from './YearView.js';
 import styles from './JalaliDatePicker.module.css';
 
 export type { DayClickInfo };

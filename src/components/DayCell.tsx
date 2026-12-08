@@ -1,8 +1,8 @@
 'use client';
 
-import type { JalaliDate } from '../core/types';
-import type { EnrichedDayCell } from '../react/useJalaliCalendar';
-import { DayContent, dayClassName, dayText, isDayTinted } from './dayVisual';
+import type { JalaliDate } from '../core/types.js';
+import type { EnrichedDayCell } from '../react/useJalaliCalendar.js';
+import { DayContent, dayClassName, dayText, isDayTinted } from './dayVisual.js';
 
 interface DayCellProps {
   cell: EnrichedDayCell;

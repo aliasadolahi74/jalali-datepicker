@@ -13,17 +13,17 @@
  */
 import type { ReactNode } from 'react';
 
-import { buildMonthGrid } from '../core/calendar';
-import { PERSIAN_WEEKDAYS_SHORT } from '../core/constants';
-import type { BaseDayCell, JalaliDate } from '../core/types';
-import type { DayEvent } from '../events/types';
-import { groupEventsByDay } from '../events/group';
-import { resolveDayMeta } from '../holidays/resolve';
-import type { DayMeta, HolidayConfig } from '../holidays/types';
-import { IRAN_HOLIDAYS } from '../holidays/iran.holidays';
-import { cn } from '../utils/cn';
-import type { DayClickInfo } from './dayClick';
-import { DayContent, dayClassName, dayText, isDayTinted } from './dayVisual';
+import { buildMonthGrid } from '../core/calendar.js';
+import { PERSIAN_WEEKDAYS_SHORT } from '../core/constants.js';
+import type { BaseDayCell, JalaliDate } from '../core/types.js';
+import type { DayEvent } from '../events/types.js';
+import { groupEventsByDay } from '../events/group.js';
+import { resolveDayMeta } from '../holidays/resolve.js';
+import type { DayMeta, HolidayConfig } from '../holidays/types.js';
+import { IRAN_HOLIDAYS } from '../holidays/iran.holidays.js';
+import { cn } from '../utils/cn.js';
+import type { DayClickInfo } from './dayClick.js';
+import { DayContent, dayClassName, dayText, isDayTinted } from './dayVisual.js';
 import styles from './JalaliDatePicker.module.css';
 
 export interface JalaliMonthGridProps {

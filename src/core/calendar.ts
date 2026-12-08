@@ -5,9 +5,9 @@
  * month lengths are delegated to the dayjs Jalali engine, which is correct
  * across the full range (verified: Esfand is 30 days only in leap years).
  */
-import { dayjs, jalaliDayjs, toJalaliDate } from './dayjs';
-import type { BaseDayCell, JalaliDate } from './types';
-import { CELLS_IN_GRID, DAYS_IN_WEEK, jsDayToPersian } from './constants';
+import { dayjs, jalaliDayjs, toJalaliDate } from './dayjs.js';
+import type { BaseDayCell, JalaliDate } from './types.js';
+import { CELLS_IN_GRID, DAYS_IN_WEEK, jsDayToPersian } from './constants.js';
 
 /**
  * Today in the Jalali calendar.

@@ -1,5 +1,5 @@
-import { dayKey } from '../core/calendar';
-import type { DayEvent } from './types';
+import { dayKey } from '../core/calendar.js';
+import type { DayEvent } from './types.js';
 
 /**
  * Index events by {@link dayKey} so a grid can look up a day's events in O(1)

@@ -1,7 +1,7 @@
 'use client';
 
-import type { YearOption } from '../react/useJalaliCalendar';
-import { cn } from '../utils/cn';
+import type { YearOption } from '../react/useJalaliCalendar.js';
+import { cn } from '../utils/cn.js';
 import styles from './JalaliDatePicker.module.css';
 
 interface YearViewProps {
