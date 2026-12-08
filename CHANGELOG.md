@@ -1,3 +1,10 @@
+## [1.3.2](https://github.com/aliasadolahi74/jalali-datepicker/compare/v1.3.1...v1.3.2) (2026-12-08)
+
+
+### Bug Fixes
+
+* resolve types in Node projects ([#18](https://github.com/aliasadolahi74/jalali-datepicker/issues/18)) ([97424a9](https://github.com/aliasadolahi74/jalali-datepicker/commit/97424a9f1d9d106d3e4a9de2554803dd9f404482)), closes [#17](https://github.com/aliasadolahi74/jalali-datepicker/issues/17)
+
 ## [1.3.1](https://github.com/aliasadolahi74/jalali-datepicker/compare/v1.3.0...v1.3.1) (2026-08-13)
 
 
