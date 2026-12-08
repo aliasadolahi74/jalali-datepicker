@@ -1,8 +1,8 @@
 'use client';
 
-import type { CalendarView } from '../core/types';
-import type { UseJalaliCalendarResult } from '../react/useJalaliCalendar';
-import { ChevronLeftIcon, ChevronRightIcon } from './icons';
+import type { CalendarView } from '../core/types.js';
+import type { UseJalaliCalendarResult } from '../react/useJalaliCalendar.js';
+import { ChevronLeftIcon, ChevronRightIcon } from './icons.js';
 import styles from './JalaliDatePicker.module.css';
 
 const PREV_LABEL: Record<CalendarView, string> = {

@@ -1,5 +1,5 @@
-import type { JalaliDate } from '../core/types';
-import type { DayEvent } from '../events/types';
+import type { JalaliDate } from '../core/types.js';
+import type { DayEvent } from '../events/types.js';
 
 /**
  * Everything known about the day that was clicked, at click time. Shared by

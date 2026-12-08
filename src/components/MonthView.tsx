@@ -1,7 +1,7 @@
 'use client';
 
-import type { MonthOption } from '../react/useJalaliCalendar';
-import { cn } from '../utils/cn';
+import type { MonthOption } from '../react/useJalaliCalendar.js';
+import { cn } from '../utils/cn.js';
 import styles from './JalaliDatePicker.module.css';
 
 interface MonthViewProps {

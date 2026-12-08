@@ -5,9 +5,9 @@
  * timestamp, a formatted Gregorian string, or a formatted Jalali string. Format
  * strings use dayjs tokens (`YYYY`, `MM`, `dddd`, `MMMM`, …).
  */
-import { dayjs, jalaliDayjs, toJalaliDate } from '../core/dayjs';
-import type { JalaliDate } from '../core/types';
-import { toPersianDigits } from './digits';
+import { dayjs, jalaliDayjs, toJalaliDate } from '../core/dayjs.js';
+import type { JalaliDate } from '../core/types.js';
+import { toPersianDigits } from './digits.js';
 
 /** The native `Date` at local midnight of the given Jalali day. */
 export function toDate(date: JalaliDate): Date {

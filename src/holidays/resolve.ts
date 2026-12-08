@@ -1,6 +1,6 @@
-import { compareJalali } from '../core/calendar';
-import type { JalaliDate } from '../core/types';
-import type { DayMeta, HolidayConfig, HolidayRule } from './types';
+import { compareJalali } from '../core/calendar.js';
+import type { JalaliDate } from '../core/types.js';
+import type { DayMeta, HolidayConfig, HolidayRule } from './types.js';
 
 function matches(rule: HolidayRule, date: JalaliDate): boolean {
   switch (rule.type) {

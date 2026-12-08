@@ -3,7 +3,7 @@
  * {@link HolidayConfig} (see `iran.holidays.ts` for the default) to mark
  * weekends, public holidays, and vacations — without touching the picker.
  */
-import type { JalaliDate } from '../core/types';
+import type { JalaliDate } from '../core/types.js';
 
 /** A holiday that recurs on the same Jalali month/day every year (a fixed solar holiday). */
 export interface RecurringHolidayRule {

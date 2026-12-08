@@ -4,10 +4,10 @@
  * a `JalaliDate` is a parsing problem — and parsing untrusted input is why
  * everything here returns `null` instead of throwing.
  */
-import { daysInMonth } from '../core/calendar';
-import { JALALI_MONTHS } from '../core/constants';
-import type { JalaliDate } from '../core/types';
-import { toLatinDigits } from './digits';
+import { daysInMonth } from '../core/calendar.js';
+import { JALALI_MONTHS } from '../core/constants.js';
+import type { JalaliDate } from '../core/types.js';
+import { toLatinDigits } from './digits.js';
 
 /** Patterns tried, in order, when the caller does not name one. */
 const DEFAULT_PATTERNS = ['YYYY/MM/DD', 'YYYY-MM-DD', 'D MMMM YYYY'];

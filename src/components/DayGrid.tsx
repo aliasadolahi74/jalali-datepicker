@@ -2,11 +2,11 @@
 
 import { type KeyboardEvent, useMemo, useRef, useState } from 'react';
 
-import { DAYS_IN_WEEK } from '../core/constants';
-import type { JalaliDate } from '../core/types';
-import type { EnrichedDayCell } from '../react/useJalaliCalendar';
-import { cn } from '../utils/cn';
-import { DayCell } from './DayCell';
+import { DAYS_IN_WEEK } from '../core/constants.js';
+import type { JalaliDate } from '../core/types.js';
+import type { EnrichedDayCell } from '../react/useJalaliCalendar.js';
+import { cn } from '../utils/cn.js';
+import { DayCell } from './DayCell.js';
 import styles from './JalaliDatePicker.module.css';
 
 interface DayGridProps {

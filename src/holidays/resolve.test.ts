@@ -1,8 +1,8 @@
 import { describe, expect, it } from 'vitest';
 
-import { resolveDayMeta } from './resolve';
-import type { HolidayConfig } from './types';
-import { WEEKDAY } from '../core/constants';
+import { resolveDayMeta } from './resolve.js';
+import type { HolidayConfig } from './types.js';
+import { WEEKDAY } from '../core/constants.js';
 
 const config: HolidayConfig = {
   weekends: [WEEKDAY.FRIDAY],

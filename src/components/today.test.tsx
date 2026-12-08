@@ -4,9 +4,9 @@ import { createRoot } from 'react-dom/client';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { afterEach, describe, expect, it } from 'vitest';
 
-import { JalaliDatePicker } from './JalaliDatePicker';
-import { JalaliMonthGrid } from './JalaliMonthGrid';
-import { todayJalali } from '../core/calendar';
+import { JalaliDatePicker } from './JalaliDatePicker.js';
+import { JalaliMonthGrid } from './JalaliMonthGrid.js';
+import { todayJalali } from '../core/calendar.js';
 
 const TODAY = { year: 1405, month: 5, day: 17 };
 

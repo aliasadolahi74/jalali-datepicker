@@ -13,7 +13,7 @@ import jalaliday from 'jalaliday/dayjs';
 // the extensionless form; `node --experimental-vm-modules`-free plain Node does
 // not, and throws ERR_MODULE_NOT_FOUND.
 import 'dayjs/locale/fa.js';
-import type { JalaliDate } from './types';
+import type { JalaliDate } from './types.js';
 
 // dayjs's own idempotence guard lives on the *plugin function* (`plugin.$i`),
 // which only works while every caller shares one plugin instance. Since the

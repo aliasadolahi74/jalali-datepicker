@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 
-import { isValidJalali, parseJalali } from './parse';
-import { toJalali } from './convert';
+import { isValidJalali, parseJalali } from './parse.js';
+import { toJalali } from './convert.js';
 
 describe('parseJalali', () => {
   it('parses the Persian long form', () => {
